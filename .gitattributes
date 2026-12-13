@@ -1,0 +1,12 @@
+# Auto detect text files and perform line normalization
+* text=auto
+
+# Custom overrides for source and configuration files
+*.cs text diff=csharp
+*.csproj text
+*.sln text
+*.slnx text
+*.json text
+*.md text
+*.gitignore text
+*.gitattributes text
