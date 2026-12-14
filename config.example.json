@@ -1,0 +1,8 @@
+{
+  "sourcePath": "C:\\Users\\TwojaNazwa\\Pictures\\iCloud Photos\\Photos",
+  "destinationPath": "C:\\Users\\TwojaNazwa\\OneDrive\\Photos\\iCloud",
+  "startDate": "2024-01-01",
+  "endDate": "2024-12-31",
+  "dryRun": false,
+  "verifyChecksums": true
+}
