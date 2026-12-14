@@ -3,6 +3,15 @@
 ##
 ## Get latest from `dotnet new gitignore`
 
+# Local configuration files
+config.json
+config.local.json
+*.local.json
+
+# Migration reports
+Raport_*.md
+MigrationReport_*.md
+
 # dotenv files
 .env
 
